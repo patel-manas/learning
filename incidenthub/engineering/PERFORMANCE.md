@@ -1,0 +1,4 @@
+# Performance and capacity
+Use k6 open arrival-rate workloads; record hardware, dataset, commit, warmup, duration and generator saturation. Baseline 10 RPS; ramp 50/100/250/500 and higher only within local resource budget. Separate read, write, alert and burst workloads. Advanced targets 5k API RPS and 10k alerts/s are aspirational, not requirements on a laptop.
+Measure p50/p95/p99, errors, CPU, heap, GC, DB pool wait, locks, cache hit ratio, lag, queue age. Compare one change at a time; run repeated trials.
+Experiments: missing index, deep offset vs cursor, pool size, cache stampede, hot tenant, retry amplification, batching, CPU flame graph, heap soak. Use Little's law only for stable measured systems. Bound queues, shed optional work, protect critical writes. Document saturation knee, headroom, cost and trade-offs.

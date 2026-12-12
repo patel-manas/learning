@@ -11,3 +11,6 @@ A 52-week, 10-hour/week curriculum focused on engineering judgment, reliability,
 - [Postmortem template](postmortems/TEMPLATE.md)
 
 Build one evolving incident management system using synthetic data. Never commit secrets or employer code.
+
+## Product-driven learning
+[IncidentHub project specifications](incidenthub/README.md) — PRD, ERD, architecture, feature roadmap and engineering plans.
