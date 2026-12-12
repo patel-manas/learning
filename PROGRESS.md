@@ -1,0 +1,54 @@
+# Progress tracker
+
+- [ ] [Week 1: Go service basics](curriculum/Q1-backend-foundations/week-01.md) — evidence: pending
+- [ ] [Week 2: Concurrency and cancellation](curriculum/Q1-backend-foundations/week-02.md) — evidence: pending
+- [ ] [Week 3: Go runtime and testing](curriculum/Q1-backend-foundations/week-03.md) — evidence: pending
+- [ ] [Week 4: Service lifecycle](curriculum/Q1-backend-foundations/week-04.md) — evidence: pending
+- [ ] [Week 5: Architecture boundaries](curriculum/Q1-backend-foundations/week-05.md) — evidence: pending
+- [ ] [Week 6: API contracts](curriculum/Q1-backend-foundations/week-06.md) — evidence: pending
+- [ ] [Week 7: Business invariants](curriculum/Q1-backend-foundations/week-07.md) — evidence: pending
+- [ ] [Week 8: Idempotency](curriculum/Q1-backend-foundations/week-08.md) — evidence: pending
+- [ ] [Week 9: PostgreSQL foundations](curriculum/Q1-backend-foundations/week-09.md) — evidence: pending
+- [ ] [Week 10: Transactions](curriculum/Q1-backend-foundations/week-10.md) — evidence: pending
+- [ ] [Week 11: Query performance](curriculum/Q1-backend-foundations/week-11.md) — evidence: pending
+- [ ] [Week 12: Connection management](curriculum/Q1-backend-foundations/week-12.md) — evidence: pending
+- [ ] [Week 13: Quarter review](curriculum/Q1-backend-foundations/week-13.md) — evidence: pending
+- [ ] [Week 14: Networking](curriculum/Q2-distributed-systems/week-14.md) — evidence: pending
+- [ ] [Week 15: Caching](curriculum/Q2-distributed-systems/week-15.md) — evidence: pending
+- [ ] [Week 16: Cache at scale](curriculum/Q2-distributed-systems/week-16.md) — evidence: pending
+- [ ] [Week 17: Resilience](curriculum/Q2-distributed-systems/week-17.md) — evidence: pending
+- [ ] [Week 18: Admission control](curriculum/Q2-distributed-systems/week-18.md) — evidence: pending
+- [ ] [Week 19: Messaging fundamentals](curriculum/Q2-distributed-systems/week-19.md) — evidence: pending
+- [ ] [Week 20: Transactional outbox](curriculum/Q2-distributed-systems/week-20.md) — evidence: pending
+- [ ] [Week 21: Consumer reliability](curriculum/Q2-distributed-systems/week-21.md) — evidence: pending
+- [ ] [Week 22: Workflow orchestration](curriculum/Q2-distributed-systems/week-22.md) — evidence: pending
+- [ ] [Week 23: Distributed consistency](curriculum/Q2-distributed-systems/week-23.md) — evidence: pending
+- [ ] [Week 24: Partitioning](curriculum/Q2-distributed-systems/week-24.md) — evidence: pending
+- [ ] [Week 25: Coordination](curriculum/Q2-distributed-systems/week-25.md) — evidence: pending
+- [ ] [Week 26: Quarter review](curriculum/Q2-distributed-systems/week-26.md) — evidence: pending
+- [ ] [Week 27: Observability foundations](curriculum/Q3-production-engineering/week-27.md) — evidence: pending
+- [ ] [Week 28: Metrics and dashboards](curriculum/Q3-production-engineering/week-28.md) — evidence: pending
+- [ ] [Week 29: Distributed tracing](curriculum/Q3-production-engineering/week-29.md) — evidence: pending
+- [ ] [Week 30: SLO engineering](curriculum/Q3-production-engineering/week-30.md) — evidence: pending
+- [ ] [Week 31: Incident response](curriculum/Q3-production-engineering/week-31.md) — evidence: pending
+- [ ] [Week 32: Performance methodology](curriculum/Q3-production-engineering/week-32.md) — evidence: pending
+- [ ] [Week 33: CPU profiling](curriculum/Q3-production-engineering/week-33.md) — evidence: pending
+- [ ] [Week 34: Memory profiling](curriculum/Q3-production-engineering/week-34.md) — evidence: pending
+- [ ] [Week 35: Capacity planning](curriculum/Q3-production-engineering/week-35.md) — evidence: pending
+- [ ] [Week 36: Load shedding](curriculum/Q3-production-engineering/week-36.md) — evidence: pending
+- [ ] [Week 37: Database scaling](curriculum/Q3-production-engineering/week-37.md) — evidence: pending
+- [ ] [Week 38: Chaos engineering](curriculum/Q3-production-engineering/week-38.md) — evidence: pending
+- [ ] [Week 39: Quarter review](curriculum/Q3-production-engineering/week-39.md) — evidence: pending
+- [ ] [Week 40: Containers](curriculum/Q4-scale-and-ai/week-40.md) — evidence: pending
+- [ ] [Week 41: Kubernetes fundamentals](curriculum/Q4-scale-and-ai/week-41.md) — evidence: pending
+- [ ] [Week 42: Scaling and rollout](curriculum/Q4-scale-and-ai/week-42.md) — evidence: pending
+- [ ] [Week 43: Infrastructure as code](curriculum/Q4-scale-and-ai/week-43.md) — evidence: pending
+- [ ] [Week 44: CI/CD and supply chain](curriculum/Q4-scale-and-ai/week-44.md) — evidence: pending
+- [ ] [Week 45: Security foundations](curriculum/Q4-scale-and-ai/week-45.md) — evidence: pending
+- [ ] [Week 46: API security](curriculum/Q4-scale-and-ai/week-46.md) — evidence: pending
+- [ ] [Week 47: AI service integration](curriculum/Q4-scale-and-ai/week-47.md) — evidence: pending
+- [ ] [Week 48: Retrieval and evaluation](curriculum/Q4-scale-and-ai/week-48.md) — evidence: pending
+- [ ] [Week 49: Agent workflows](curriculum/Q4-scale-and-ai/week-49.md) — evidence: pending
+- [ ] [Week 50: Disaster recovery](curriculum/Q4-scale-and-ai/week-50.md) — evidence: pending
+- [ ] [Week 51: Production readiness](curriculum/Q4-scale-and-ai/week-51.md) — evidence: pending
+- [ ] [Week 52: Portfolio and staff review](curriculum/Q4-scale-and-ai/week-52.md) — evidence: pending
